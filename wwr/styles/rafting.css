@@ -427,3 +427,271 @@ footer p {
     width: 100%;
   }
 }
+
+
+/* ================================= */
+/* HOME PAGE */
+/* ================================= */
+
+/* Allow the home page to use the full browser width */
+.home-page {
+    max-width: none;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* ================================= */
+/* HERO IMAGE */
+/* ================================= */
+
+.home-page .hero {
+    position: relative;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.home-page .hero > img {
+    display: block;
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+.home-page .hero h1 {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    width: 100%;
+    padding: 20px;
+    text-align: center;
+    font-size: 2.5rem;
+    color: white;
+    background-color: rgba(18, 59, 93, 0.75);
+}
+
+/* ================================= */
+/* CALL TO ACTION */
+/* ================================= */
+
+.home-page .home-cta {
+    margin: 0;
+    padding: 45px 20px;
+    text-align: center;
+    background-color: #e8f4f8;
+}
+
+.home-page .home-cta h2 {
+    margin-bottom: 15px;
+}
+
+.home-page .home-cta p {
+    max-width: 650px;
+    margin: 10px auto;
+    padding: 0;
+    line-height: 1.6;
+}
+
+.cta-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 28px;
+    background-color: var(--secondary-color);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.cta-button:hover {
+    background-color: var(--primary-color);
+}
+
+/* ================================= */
+/* HOME PAGE GRID */
+/* ================================= */
+
+.home-page .home-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    width: calc(100% - 40px);
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0;
+}
+
+.home-page .home-card {
+    margin: 0;
+    padding: 0;
+    background-color: white;
+    border: 1px solid var(--accent2-color);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.home-page .home-card img {
+    display: block;
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.home-page .home-card-content {
+    padding: 20px;
+}
+
+.home-page .home-card-content h2 {
+    margin-bottom: 12px;
+}
+
+.home-page .home-card-content p {
+    margin: 0;
+    padding: 0;
+    line-height: 1.7;
+}
+
+/* ================================= */
+/* NEWSLETTER */
+/* ================================= */
+
+.home-page .newsletter {
+    margin: 0;
+    padding: 45px 20px;
+    text-align: center;
+    background-color: white;
+    border-top: 1px solid var(--accent2-color);
+    border-bottom: 1px solid var(--accent2-color);
+}
+
+.home-page .newsletter h2 {
+    margin-bottom: 15px;
+}
+
+.home-page .newsletter p {
+    max-width: 650px;
+    margin: 10px auto 20px;
+    padding: 0;
+}
+
+.home-page .newsletter-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 450px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.home-page .newsletter-form div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin: 0;
+}
+
+.home-page .newsletter-form label {
+    font-weight: bold;
+}
+
+.home-page .newsletter-form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #777;
+    border-radius: 5px;
+    font: inherit;
+}
+
+.home-page .newsletter-form button {
+    padding: 12px;
+    background-color: var(--secondary-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.home-page .newsletter-form button:hover {
+    background-color: var(--primary-color);
+}
+
+/* ================================= */
+/* ADVENTURE GALLERY */
+/* ================================= */
+
+.home-page .adventures {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid var(--accent2-color);
+}
+
+.home-page .adventures h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.home-page .adventure-gallery {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 15px;
+    text-align: center;
+}
+
+.home-page .adventure-gallery figure {
+    margin: 0;
+    padding: 0;
+}
+
+.home-page .adventure-gallery img {
+    display: block;
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+}
+
+.home-page .adventure-gallery figcaption {
+    margin-top: 10px;
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+/* ================================= */
+/* HOME PAGE RESPONSIVE DESIGN */
+/* ================================= */
+
+@media screen and (max-width: 700px) {
+
+    .home-page .hero > img {
+        height: 350px;
+    }
+
+    .home-page .hero h1 {
+        font-size: 1.7rem;
+    }
+
+    .home-page .home-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-page .adventure-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .home-page .adventures {
+        margin: 25px 15px;
+    }
+}
+
+@media screen and (max-width: 400px) {
+
+    .home-page .adventure-gallery {
+        grid-template-columns: 1fr;
+    }
+
+}
